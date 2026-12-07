@@ -1,0 +1,8 @@
+running-config*.xml
+*.xml.bak
+*.pfx
+*.pem
+*.key
+*secret*
+*.log
+.env

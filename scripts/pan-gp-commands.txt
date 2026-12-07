@@ -1,0 +1,22 @@
+# Palo Alto operational commands for GlobalProtect
+
+# Who is connected
+show global-protect-gateway current-user
+show global-protect-gateway current-user user <upn>
+
+# Recent logouts / failures
+show global-protect-gateway previous-user
+
+# Authentication and SAML debugging
+test authentication authentication-profile AP-GP-SAML username <upn> password   (not for SAML; use system logs)
+show log system subtype eq auth direction equal backward
+show log system subtype eq globalprotect direction equal backward
+debug authd on debug
+less mp-log authd.log
+debug authd off
+
+# Gateway statistics
+show global-protect-gateway statistics
+
+# Kick a user (forces reconnect / re-auth)
+request global-protect-gateway client-logout gateway <gw-name>-N user <upn> reason force-logout computer <hostname>
