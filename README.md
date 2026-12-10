@@ -3,6 +3,16 @@
 > **Use this when:** you inherit a Palo Alto with GlobalProtect and need to find out how it works, or a user can't connect.
 > **Platforms:** PAN-OS 10.x/11.x, GlobalProtect 6.x, Microsoft Entra ID  ·  **Effort:** 1–2 h  ·  **Risk:** Low (read-only)
 
+**At a glance**
+
+```mermaid
+flowchart LR
+  U["Remote user<br/>GlobalProtect"] --> P["Portal and<br/>gateway"]
+  P -- "SAML redirect" --> E["Entra ID<br/>+ MFA"]
+  E -- "assertion" --> P
+  P --> LAN["Internal network"]
+```
+
 ## Contents
 - [Repository contents](#repository-contents)
 - [1. Overview & scope](#1-overview--scope)
