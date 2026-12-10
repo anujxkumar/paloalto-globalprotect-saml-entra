@@ -3,6 +3,13 @@
 > **Use this when:** you inherit a Palo Alto with GlobalProtect and need to find out how it works, or a user can't connect.
 > **Platforms:** PAN-OS 10.x/11.x, GlobalProtect 6.x, Microsoft Entra ID  ·  **Effort:** 1–2 h  ·  **Risk:** Low (read-only)
 
+> [!NOTE]
+> **In plain words:** Inherited a Palo Alto firewall and nobody knows how its remote-access VPN works? This guide reads the configuration file and tells you everything: the address users connect to, how they sign in (through Microsoft Entra), who is allowed in and what they can reach. It also has a step-by-step checklist for "I can't connect" tickets.
+>
+> **Who it helps:** Engineers taking over or supporting GlobalProtect.  
+> **What you end up with:** A clear picture of the VPN setup, and quicker fixes for user tickets.  
+> **Real-world size:** 1–2 hours, read-only.
+
 **At a glance**
 
 ```mermaid
