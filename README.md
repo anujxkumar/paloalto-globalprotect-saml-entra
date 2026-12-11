@@ -223,6 +223,15 @@ Configuration review is read-only. For changes, use `Revert to running config` b
 
 ---
 
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **GlobalProtect SAML authentication with Microsoft Entra ID fails**: Entity ID, reply URL or certificate mismatch.
+- **`AADSTS50011`: reply URL does not match (GlobalProtect)**: ACS URL in the Entra app must match the portal/gateway.
+- **GlobalProtect SAML certificate expired / renewal**: Certificate renewal steps.
+- **GlobalProtect client troubleshooting after SAML change**: Client-side checks.
+
 ## References
 **Microsoft Learn**
 - [Tutorial: Microsoft Entra SSO integration with Palo Alto Networks – GlobalProtect](https://learn.microsoft.com/entra/identity/saas-apps/palo-alto-networks-globalprotect-tutorial)
